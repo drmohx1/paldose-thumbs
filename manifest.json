@@ -2,58 +2,62 @@
  "generated": "2026-12-20",
  "base": "https://drmohx1.github.io/paldose-thumbs/",
  "size": 300,
- "fill": 0.94,
  "count": 5,
  "items": {
   "PD-000015": {
    "file": "PD-000015.jpg",
-   "bytes": 13974,
+   "bytes": 13941,
    "w": 300,
    "h": 300,
-   "object": [
-    174,
-    282
-   ]
+   "pack_wh": [
+    191,
+    294
+   ],
+   "fill": 0.817
   },
   "PD-000948": {
    "file": "PD-000948.jpg",
-   "bytes": 13064,
+   "bytes": 12326,
    "w": 300,
    "h": 300,
-   "object": [
-    282,
-    161
-   ]
+   "pack_wh": [
+    294,
+    178
+   ],
+   "fill": 0.817
   },
   "PD-001503": {
    "file": "PD-001503.jpg",
-   "bytes": 14246,
+   "bytes": 13810,
    "w": 300,
    "h": 300,
-   "object": [
-    196,
-    282
-   ]
+   "pack_wh": [
+    212,
+    294
+   ],
+   "fill": 0.817
   },
   "PD-002494": {
    "file": "PD-002494.jpg",
-   "bytes": 10233,
+   "bytes": 10380,
    "w": 300,
    "h": 300,
-   "object": [
-    165,
-    282
-   ]
+   "pack_wh": [
+    182,
+    294
+   ],
+   "fill": 0.818
   },
   "PD-003234": {
    "file": "PD-003234.jpg",
-   "bytes": 12446,
+   "bytes": 13592,
    "w": 300,
    "h": 300,
-   "object": [
-    147,
-    282
-   ]
+   "pack_wh": [
+    154,
+    294
+   ],
+   "fill": 0.969
   }
  }
 }
